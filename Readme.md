@@ -6,7 +6,6 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/weprodev/wpd-message-gateway/actions/workflows/ci.yml"><img src="https://github.com/weprodev/wpd-message-gateway/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://pkg.go.dev/github.com/weprodev/wpd-message-gateway"><img src="https://pkg.go.dev/badge/github.com/weprodev/wpd-message-gateway.svg" alt="Go Reference"></a>
   <a href="https://github.com/weprodev/wpd-message-gateway/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License"></a>
 </p>
